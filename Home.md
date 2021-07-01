@@ -5,5 +5,5 @@ Welcome to the 'GPU is mine'
 ### About the service
 
 ### Our logs 
-[[2021.06.30] 미팅 1회차 질문 리스트](https://github.com/gpu-is-mine/issues/wiki/%5B2021.06.30%5D-미팅-1회차---질문-리스트)   
-[[2021.06.30] 오전 회의 / 팀 문화 대화](https://github.com/gpu-is-mine/issues/wiki/%5B2021.06.30%5D-시작-회의---팀-문화-대화)
+[2021.06.30 | 1st 미팅 | 질문 리스트](https://github.com/gpu-is-mine/issues/wiki/2021.06.30-%7C-1st-미팅-%7C-질문-리스트)   
+[2021.06.30 | 시작 회의 | 규칙과 문화](https://github.com/gpu-is-mine/issues/wiki/2021.06.30-%7C-시작-회의-%7C-규칙과-문화)
